@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+.venv/
+venv/
+.env
+.env.*
+*.accdb
+*.mdb
+*.laccdb
+*.exe
